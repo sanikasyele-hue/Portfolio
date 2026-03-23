@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanika Yele — Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Syne:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── CURSOR ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- ── NAV ── -->
+  <nav id="navbar">
+    <a href="#hero" class="nav-logo">&lt;SY /&gt;</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      <span>Open to internships</span>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section id="hero">
+    <div class="hero-bg-grid"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <p class="hero-greeting reveal">Hi, I'm</p>
+      <h1 class="hero-name reveal">
+        Sanika<br><em>Yele.</em>
+      </h1>
+      <p class="hero-role reveal">
+        <span class="typed-wrapper">
+          <span class="typed" id="typed-text"></span><span class="cursor-blink">|</span>
+        </span>
+      </p>
+      <p class="hero-desc reveal">
+        3rd year IT student at Saraswati College of Engineering, Navi Mumbai.<br>
+        Building web apps, data systems, and things that matter.
+      </p>
+      <div class="hero-cta reveal">
+        <a href="#projects" class="btn btn-primary">View My Work</a>
+        <a href="#contact" class="btn btn-ghost">Let's Connect →</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="stat"><span class="stat-n">8.3</span><span class="stat-l">CGPA</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-n">3+</span><span class="stat-l">Projects</span></div>
+        <div class="stat-sep"></div>
+        <div class="stat"><span class="stat-n">3rd</span><span class="stat-l">Year B.E.</span></div>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <span>scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section id="about">
+    <div class="section-label reveal">
+      <span class="label-num">01</span>
+      <span class="label-text">About Me</span>
+    </div>
+
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="reveal">Turning ideas into <em>real things</em> on the web.</h2>
+        <p class="reveal">I'm Sanika, a passionate Information Technology student who loves building things — from food donation platforms that connect communities, to machine learning systems that predict air quality.</p>
+        <p class="reveal">When I'm not coding, you'll find me performing at college cultural festivals — because great software, like great dance, is all about rhythm, flow, and making people feel something.</p>
+        <p class="reveal">I'm actively seeking a summer internship where I can contribute to real-world projects and grow alongside experienced developers.</p>
+        <div class="about-links reveal">
+          <a href="https://linkedin.com/in/sanikayele" target="_blank" class="about-link">↗ LinkedIn</a>
+          <a href="https://github.com/sanikayele" target="_blank" class="about-link">↗ GitHub</a>
+          <a href="mailto:sanikasyele@gmail.com" class="about-link">↗ Email Me</a>
+        </div>
+      </div>
+
+      <div class="about-right">
+        <div class="about-card reveal">
+          <div class="card-accent"></div>
+          <div class="about-avatar">SY</div>
+          <h3>Sanika Yele</h3>
+          <p class="about-card-role">IT Student & Developer</p>
+          <div class="about-info-list">
+            <div class="info-row">
+              <span class="info-icon">📍</span>
+              <span>New Panvel, Navi Mumbai</span>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">🎓</span>
+              <span>Saraswati College of Engineering</span>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📅</span>
+              <span>Expected Graduation: 2027</span>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">🏆</span>
+              <span>CGPA: 8.3 / 10</span>
+            </div>
+            <div class="info-row">
+              <span class="info-icon">📜</span>
+              <span>Infosys Springboard — Developer Track</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section id="skills" class="skills-section">
+    <div class="section-label reveal">
+      <span class="label-num">02</span>
+      <span class="label-text">Skills</span>
+    </div>
+    <h2 class="section-heading reveal">What I work with</h2>
+
+    <div class="skills-grid">
+
+      <div class="skill-card reveal" data-color="teal">
+        <div class="skill-card-header">
+          <span class="skill-icon">⌨️</span>
+          <span class="skill-cat">Languages</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Java</span>
+          <span class="tag">Python</span>
+          <span class="tag">C</span>
+          <span class="tag">JavaScript</span>
+        </div>
+        <div class="skill-bar-group">
+          <div class="skill-bar-item">
+            <span>Python</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:72%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>Java</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:55%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>JavaScript</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:60%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-color="coral">
+        <div class="skill-card-header">
+          <span class="skill-icon">🌐</span>
+          <span class="skill-cat">Web Development</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">HTML5</span>
+          <span class="tag">CSS3</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">Responsive Design</span>
+        </div>
+        <div class="skill-bar-group">
+          <div class="skill-bar-item">
+            <span>HTML5</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:88%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>CSS3</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:82%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>Responsive Design</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:78%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-color="amber">
+        <div class="skill-card-header">
+          <span class="skill-icon">🗄️</span>
+          <span class="skill-cat">Database & CS</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">MySQL</span>
+          <span class="tag">DBMS</span>
+          <span class="tag">OOP</span>
+          <span class="tag">DSA Fundamentals</span>
+        </div>
+        <div class="skill-bar-group">
+          <div class="skill-bar-item">
+            <span>MySQL</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:75%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>DBMS</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:70%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>OOP</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:65%"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="skill-card reveal" data-color="purple">
+        <div class="skill-card-header">
+          <span class="skill-icon">🛠️</span>
+          <span class="skill-cat">Tools & Platforms</span>
+        </div>
+        <div class="skill-tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">VS Code</span>
+        </div>
+        <div class="skill-bar-group">
+          <div class="skill-bar-item">
+            <span>Git & GitHub</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:80%"></div></div>
+          </div>
+          <div class="skill-bar-item">
+            <span>VS Code</span>
+            <div class="skill-bar"><div class="skill-fill" style="--w:90%"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section id="projects">
+    <div class="section-label reveal">
+      <span class="label-num">03</span>
+      <span class="label-text">Projects</span>
+    </div>
+    <h2 class="section-heading reveal">Things I've built</h2>
+
+    <!-- Netflix-style horizontal scroll row -->
+    <div class="netflix-row reveal">
+      <div class="netflix-scroll" id="projects-scroll">
+
+        <!-- Project 1 -->
+        <div class="project-card" data-index="0">
+          <div class="project-card-inner">
+            <div class="project-thumb" style="--clr:#1db954">
+              <div class="project-thumb-icon">🍱</div>
+              <div class="project-year">2023</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Full Stack</span>
+                <span class="project-status">Completed</span>
+              </div>
+              <h3 class="project-title">Food Donation Application</h3>
+              <p class="project-desc">A full-stack web platform connecting food donors with local NGOs to reduce food waste. Features user authentication, normalized MySQL schema, and responsive UI.</p>
+              <div class="project-tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span><span>MySQL</span><span>DBMS</span>
+              </div>
+              <div class="project-highlights">
+                <div class="highlight">✓ User authentication system</div>
+                <div class="highlight">✓ Normalized relational DB schema</div>
+                <div class="highlight">✓ Donor ↔ NGO matching</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-index="1">
+          <div class="project-card-inner">
+            <div class="project-thumb" style="--clr:#e50914">
+              <div class="project-thumb-icon">🌫️</div>
+              <div class="project-year">2025</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Data Science</span>
+                <span class="project-status">Completed</span>
+              </div>
+              <h3 class="project-title">AQI Prediction System</h3>
+              <p class="project-desc">Machine learning model forecasting Air Quality Index pollution levels. Processed real-world environmental datasets with feature engineering and data visualization.</p>
+              <div class="project-tags">
+                <span>Python</span><span>ML</span><span>Data Processing</span><span>Visualization</span>
+              </div>
+              <div class="project-highlights">
+                <div class="highlight">✓ Real-world dataset processing</div>
+                <div class="highlight">✓ Feature engineering pipeline</div>
+                <div class="highlight">✓ AQI trend visualization</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-index="2">
+          <div class="project-card-inner">
+            <div class="project-thumb" style="--clr:#0070f3">
+              <div class="project-thumb-icon">🌿</div>
+              <div class="project-year">2024</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Frontend</span>
+                <span class="project-status">Completed</span>
+              </div>
+              <h3 class="project-title">Nature Museum Website</h3>
+              <p class="project-desc">Responsive multi-page website for a nature museum with mobile-first design principles, intuitive UI layout, and consistent cross-device experience.</p>
+              <div class="project-tags">
+                <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive</span>
+              </div>
+              <div class="project-highlights">
+                <div class="highlight">✓ Mobile-first design</div>
+                <div class="highlight">✓ Multi-page navigation</div>
+                <div class="highlight">✓ Educational audience UX</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Coming soon card -->
+        <div class="project-card project-card--soon">
+          <div class="project-card-inner">
+            <div class="project-thumb" style="--clr:#7c6af7">
+              <div class="project-thumb-icon">✦</div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-type">Coming Soon</span>
+              </div>
+              <h3 class="project-title">Next Project</h3>
+              <p class="project-desc">Currently exploring new ideas. Stay tuned for what's next — something exciting is in the works.</p>
+              <div class="project-tags">
+                <span>TBD</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+      <button class="scroll-btn scroll-left" id="scroll-left" aria-label="Scroll left">‹</button>
+      <button class="scroll-btn scroll-right" id="scroll-right" aria-label="Scroll right">›</button>
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section id="contact">
+    <div class="section-label reveal">
+      <span class="label-num">04</span>
+      <span class="label-text">Contact</span>
+    </div>
+
+    <div class="contact-grid">
+      <div class="contact-left">
+        <h2 class="reveal">Let's build something <em>together.</em></h2>
+        <p class="reveal">I'm actively looking for summer internship opportunities. Whether you have a project in mind or just want to say hi — my inbox is always open.</p>
+
+        <div class="contact-cards">
+          <a href="mailto:sanikasyele@gmail.com" class="contact-card reveal">
+            <span class="contact-card-icon">✉</span>
+            <div>
+              <p class="contact-card-label">Email</p>
+              <p class="contact-card-value">sanikasyele@gmail.com</p>
+            </div>
+          </a>
+          <a href="https://linkedin.com/in/sanikayele" target="_blank" class="contact-card reveal">
+            <span class="contact-card-icon">in</span>
+            <div>
+              <p class="contact-card-label">LinkedIn</p>
+              <p class="contact-card-value">linkedin.com/in/sanikayele</p>
+            </div>
+          </a>
+          <a href="https://github.com/sanikayele" target="_blank" class="contact-card reveal">
+            <span class="contact-card-icon">⌥</span>
+            <div>
+              <p class="contact-card-label">GitHub</p>
+              <p class="contact-card-value">github.com/sanikayele</p>
+            </div>
+          </a>
+          <div class="contact-card reveal">
+            <span class="contact-card-icon">📞</span>
+            <div>
+              <p class="contact-card-label">Phone</p>
+              <p class="contact-card-value">+91 84688 45770</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right reveal">
+        <form class="contact-form" id="contact-form" onsubmit="handleFormSubmit(event)">
+          <h3>Send a message</h3>
+          <div class="form-group">
+            <label>Your Name</label>
+            <input type="text" placeholder="Jane Smith" required />
+          </div>
+          <div class="form-group">
+            <label>Email Address</label>
+            <input type="email" placeholder="jane@company.com" required />
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea rows="4" placeholder="Hi Sanika, I'd love to discuss an internship opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Send Message ↗</button>
+          <p class="form-note">* I'll get back to you as soon as possible!</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer>
+    <div class="footer-inner">
+      <p class="footer-logo">&lt;SY /&gt;</p>
+      <p class="footer-copy">Designed & built by Sanika Yele · 2025</p>
+      <p class="footer-copy">B.E. Information Technology · Saraswati College of Engineering</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
